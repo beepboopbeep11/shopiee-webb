@@ -7,12 +7,12 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
-  color: #333;
-  background-color: #fafafa;
+  color: #2c3e50;
+  background-color: #fcfbfa;
 }
 
 header {
-  background-color: #94c669;
+  background-color: #2e3d30;
   color: white;
   padding: 1.2rem;
   text-align: center;
@@ -53,7 +53,7 @@ nav a, .cart-icon {
 }
 
 #cart-count {
-  background: #e74c3c;
+  background: #d35400;
   color: white;
   border-radius: 50%;
   width: 20px;
@@ -132,13 +132,13 @@ footer {
 
 .price {
   font-size: 1.2rem;
-  color: #e74c3c;
+  color: #d35400;
   font-weight: bold;
   margin: 0.6rem 0;
 }
 
 button {
-  background-color: #94c669;
+  background-color: #8064c8;
   color: white;
   border: none;
   padding: 0.5rem 1rem;
@@ -148,7 +148,7 @@ button {
 }
 
 button:hover {
-  background-color: #3a5f47;
+  background-color: #d35400;
 }
 
 /* Модальное окно корзины */

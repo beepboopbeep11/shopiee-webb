@@ -2,17 +2,17 @@
 const products = [
   {
     id: 1,
-    name: "Разделочная доска",
-    description: "Экологичная бамбуковая доска для кухни.",
-    price: 1290,
+    name: "Премиальная разделочная доска",
+    description: "Органический цельный бамбук с водоотталкивающим масляным покрытием.",
+    price: 1890,
     image: "media/doska.jpg",
     imageWebp: "media/doska.webp"
   },
   {
     id: 2,
-    name: "Чайник керамический",
-    description: "Стильный чайник на 1 литр, ручная работа.",
-    price: 2450,
+    name: "Керамический чайник «Крафтер»",
+    description: "Авторская ручная работа, объем 1.2 литра, долго сохраняет тепло.",
+    price: 3200,
     image: "media/pot.jpg",
     imageWebp: "media/pot.webp"
   },
